@@ -23,15 +23,17 @@ r3("Velocity / acceleration / jerk limit violations (%)", lambda r: " / ".join(f
 r3("Closest gap, drone centre to pillar surface (m)", lambda r: f"{min(g('min_gap_m', r)):.2f}", "not given")
 r3("Speed compared with real time", lambda r: f"{np.mean([x.get('true_rate', x['rate']) for x in r]):.2f}", "not given"); out.append("")
 D, M, N = pick(r"dyn100_\d+"), pick(r"mixed_\d+"), pick(r"near_\d+")
-out += ["### 2. Moving obstacles, 105 m\n", "| | 100 moving boxes | 50 moving boxes + 130 pillars | same scenes, avoidance radius 1.3 m |", "|---|---|---|---|"]
-row = lambda n, f: out.append(f"| {n} | {f(D)} | {f(M)} | {f(N) if N else '-'} |")
+MR, NR = pick(r"rtmixed_\d+"), pick(r"rtnear_\d+")
+out += ["### 2. Moving obstacles, 105 m\n", "| | 100 moving boxes, quarter speed | 50 boxes + 130 pillars, quarter speed | same, avoidance radius 1.3 m | 50 boxes + 130 pillars, near real time | same, avoidance radius 1.3 m |", "|---|---|---|---|---|---|"]
+row = lambda n, f: out.append(f"| {n} | {f(D)} | {f(M)} | {f(N) if N else '-'} | {f(MR) if MR else '-'} | {f(NR) if NR else '-'} |")
 row("Success, this reproduction", lambda r: f"{sum(g('success', r))} of {len(r)}")
-out.append("| Success, paper | 10 of 10 | 10 of 10 | - |")
+out.append("| Success, paper | 10 of 10 | 10 of 10 | - | 10 of 10 | - |")
 row("Avoided every moving box", lambda r: f"{sum(x['min_box_m'] >= 0.1 for x in r)} of {len(r)}")
 row("Flights that hit a pillar", lambda r: f"{sum(x['min_gap_m'] < 0.1 for x in r)} of {len(r)}")
 row("Closest centre-to-centre distance (m)", lambda r: f"{min(g('min_centre_m', r)):.2f}")
-out.append("| Same, paper (m) | 0.8 | 1.0 | - |")
-row("Closest gap to a box surface (m)", lambda r: f"{min(g('min_box_m', r)):.2f}"); row("Travel time (s)", lambda r: ms(g("travel_time_s", r))); out.append("")
+out.append("| Same, paper (m) | 0.8 | 1.0 | - | 1.0 | - |")
+row("Closest gap to a box surface (m)", lambda r: f"{min(g('min_box_m', r)):.2f}"); row("Travel time (s)", lambda r: ms(g("travel_time_s", r)))
+row("Speed compared with real time", lambda r: f"{np.mean([x.get('true_rate', x['rate']) for x in r]):.2f}"); out.append("")
 rng = sorted({float(m[1]) for k in runs if (m := re.fullmatch(r"range([\d.]+)_\d+", k))})
 tab = []
 if rng:

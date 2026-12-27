@@ -1,5 +1,5 @@
 #!/bin/bash
-# Repeats the 81 quarter-speed flights, two at a time. Takes about 5 hours on 2 cores. realtime.sh does the other ten.
+# Repeats the 81 quarter-speed flights, two at a time. Takes about 5 hours on 2 cores. realtime.sh and realtime_mixed.sh do the others.
 cd "$(dirname "$0")"; export RATE=${RATE:-0.25}; n=20
 run() { while [ $(jobs -rp | wc -l) -ge ${JOBS:-2} ]; do wait -n; done; n=$((n+1)); ROS_DOMAIN_ID=$n "$@" & }
 for i in 01 02 03 04 05 06 07 08 09 10; do run bash run.sh static_test.py static_$i 305 160; done

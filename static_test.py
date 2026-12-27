@@ -88,20 +88,25 @@ rclpy.init(); w = World(); ex = SingleThreadedExecutor(); ex.add_node(w); thread
 proc = subprocess.Popen(["ros2", "run", "mighty", "mighty", "--ros-args", "-r", "__ns:=/NX01", "-r", "__node:=mighty_node",
                          "--params-file", OUT + "/params.yaml"], stdout=open(OUT + "/planner.log", "w"), stderr=subprocess.STDOUT, preexec_fn=os.setsid)
 time.sleep(4)
-lid = Lidar(); k = 0; sent = None; DT = 0.005; nxt = time.monotonic(); late = 0; t_end = None
+THREAD = RATE >= 1  # in real time the lidar runs beside the clock, so it cannot hold the clock up
+lid = Lidar(); k = 0; sent = None; DT = 0.005; nxt = time.monotonic(); late = 0; missed = 0; scan = None; wall0 = time.monotonic()
 while True:
     w.t = 1000.0 + k * DT; c = Clock(); c.clock = w.stamp(); w.pc.publish(c)
     p = np.array([w.st.pos.x, w.st.pos.y, w.st.pos.z])
     if k % 2 == 0: w.st.header.stamp = w.stamp(); w.ps.publish(w.st)
     if k % 20 == 0:
-        s = w.stamp(); w.po.publish(cloud(lid.scan(p), s)); w.pu.publish(cloud(np.array([[p[0], p[1] + 500, 3.0]]), s))
+        s = w.stamp()
+        def job(p=p, s=s): w.po.publish(cloud(lid.scan(p), s)); w.pu.publish(cloud(np.array([[p[0], p[1] + 500, 3.0]]), s))
+        if not THREAD: job()
+        elif scan is None or not scan.is_alive(): scan = threading.Thread(target=job, daemon=True); scan.start()
+        else: missed += 1
     el = k * DT
     if el >= 3 and np.linalg.norm(p - S) < 0.3 and k % 200 == 0 and (sent is None or w.t - sent > 0.9): sent = w.t; w.send_goal()
     if w.reached or (sent and w.t - sent > TIMEOUT) or proc.poll() is not None: break
     k += 1; nxt += DT / RATE; lag = nxt - time.monotonic()
     if lag > 0: time.sleep(lag)
-    else: late += 1; nxt = max(nxt, time.monotonic() - 0.02)
-end = w.reached or w.t
+    else: late += 1; nxt = max(nxt, time.monotonic() - (0.0 if THREAD else 0.02))
+end = w.reached or w.t; true_rate = k * DT / (time.monotonic() - wall0)
 time.sleep(0.5)
 try: os.killpg(os.getpgid(proc.pid), signal.SIGINT)
 except ProcessLookupError: pass
@@ -117,6 +122,6 @@ r = dict(success=bool(w.reached) and not hit, reached=bool(w.reached), collision
          jerk_integral=round(float(jn.sum() * dt), 1), jerk_rms=round(float(np.sqrt((jn ** 2).mean())), 2),
          vel_viol_pct=pct(V, Y["v_max"]), acc_viol_pct=pct(A, Y["a_max"]), jerk_viol_pct=pct(J, Y["j_max"]),
          t_opt_ms=med("Local Traj"), commands_per_s=round(len(L) / max(T[-1], 1), 1), late_pct=round(100 * late / k, 1),
-         replans=len(R) - 1, replans_ok=len(ok), v_mean=round(float(np.linalg.norm(V, axis=1).mean()), 2), end=[round(float(x), 1) for x in p[-1]], rate=RATE, lidar_range=RANGE)
+         replans=len(R) - 1, replans_ok=len(ok), v_mean=round(float(np.linalg.norm(V, axis=1).mean()), 2), end=[round(float(x), 1) for x in p[-1]], rate=RATE, true_rate=round(true_rate, 3), lidar_missed=missed, lidar_range=RANGE)
 np.savetxt(OUT + "/track.csv", np.c_[T, p, V, A, J, gap], delimiter=",", header="t,x,y,z,vx,vy,vz,ax,ay,az,jx,jy,jz,gap", comments="", fmt="%.4f")
 json.dump(r, open(OUT + "/summary.json", "w"), indent=1); print(json.dumps(r), flush=True); os._exit(0)

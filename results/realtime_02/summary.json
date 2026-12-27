@@ -1,0 +1,28 @@
+{
+ "success": true,
+ "reached": true,
+ "collision": false,
+ "travel_time_s": 79.2,
+ "path_length_m": 310.46,
+ "min_gap_m": 0.16,
+ "jerk_integral": 429.4,
+ "jerk_rms": 8.29,
+ "vel_viol_pct": 0.0,
+ "acc_viol_pct": 0.0,
+ "jerk_viol_pct": 0.0,
+ "t_opt_ms": 14.08,
+ "commands_per_s": 100.0,
+ "late_pct": 13.7,
+ "replans": 2627,
+ "replans_ok": 2358,
+ "v_mean": 3.92,
+ "end": [
+  304.6,
+  -0.0,
+  2.9
+ ],
+ "rate": 1.0,
+ "true_rate": 0.931,
+ "lidar_missed": 0,
+ "lidar_range": 20.0
+}

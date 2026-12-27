@@ -1,0 +1,341 @@
+[INFO] [1798402816.936968563] [NX01.mighty_node]: Vehicle Type: 411966448
+[INFO] [1798402816.937066395] [NX01.mighty_node]: Provide Goal in Global Frame: 0
+[INFO] [1798402816.937088797] [NX01.mighty_node]: Use Hardware: 0
+[INFO] [1798402816.937105779] [NX01.mighty_node]: Flight Mode: terminal_goal
+[INFO] [1798402816.937122360] [NX01.mighty_node]: Visual Level: 0
+[INFO] [1798402816.937140353] [NX01.mighty_node]: File Path: /workspaces/mighty-reproduction/results/realtime_10/timing.csv
+[INFO] [1798402816.937156002] [NX01.mighty_node]: Perform Benchmark?: 1
+[INFO] [1798402816.937171902] [NX01.mighty_node]: Initial Guess Planner: sjps
+[INFO] [1798402816.937187612] [NX01.mighty_node]: DGP Planner Verbose: 0
+[INFO] [1798402816.937202690] [NX01.mighty_node]: Global Planner Huristic Weight: 2.000000
+[INFO] [1798402816.937226614] [NX01.mighty_node]: Factor DGP: 1.000000
+[INFO] [1798402816.937244708] [NX01.mighty_node]: Inflation DGP: 0.450000
+[INFO] [1798402816.937261870] [NX01.mighty_node]: X Min: -1000.000000
+[INFO] [1798402816.937276778] [NX01.mighty_node]: X Max: 1000.000000
+[INFO] [1798402816.937300963] [NX01.mighty_node]: Y Min: -1000.000000
+[INFO] [1798402816.937320179] [NX01.mighty_node]: Y Max: 1000.000000
+[INFO] [1798402816.937338383] [NX01.mighty_node]: Z Ground: 1.000000
+[INFO] [1798402816.937354824] [NX01.mighty_node]: Z Max: 5.000000
+[INFO] [1798402816.937372807] [NX01.mighty_node]: DGP Timeout Duration: 10000
+[INFO] [1798402816.937384639] [NX01.mighty_node]: Use Free Start?: 1
+[INFO] [1798402816.937400629] [NX01.mighty_node]: Free Start Factor: 1.000000
+[INFO] [1798402816.937418843] [NX01.mighty_node]: Use Free Goal?: 0
+[INFO] [1798402816.937433751] [NX01.mighty_node]: Free Goal Factor: 2.000000
+[INFO] [1798402816.937451224] [NX01.mighty_node]: Num N: 5
+[INFO] [1798402816.937466312] [NX01.mighty_node]: max_dist_vertexes: 3.000000
+[INFO] [1798402816.937483514] [NX01.mighty_node]: w_unknown: 0.000000
+[INFO] [1798402816.937499704] [NX01.mighty_node]: w_align: 0.000000
+[INFO] [1798402816.937516756] [NX01.mighty_node]: decay_len_cells: 100.000000
+[INFO] [1798402816.937533938] [NX01.mighty_node]: w_side: 0.000000
+[INFO] [1798402816.937551941] [NX01.mighty_node]: LOS Cells: 3
+[INFO] [1798402816.937584402] [NX01.mighty_node]: Min Len: 1.000000
+[INFO] [1798402816.937613246] [NX01.mighty_node]: Min Turn: 0.000000
+[INFO] [1798402816.937631620] [NX01.mighty_node]: Use State Update?: 1
+[INFO] [1798402816.937647670] [NX01.mighty_node]: Use Random Color for Global Path?: 0
+[INFO] [1798402816.937664923] [NX01.mighty_node]: Use Path Push for Paper?: 0
+[INFO] [1798402816.937685210] [NX01.mighty_node]: Local Box Size: (3.000000, 3.000000, 3.000000)
+[INFO] [1798402816.937705438] [NX01.mighty_node]: Min Dist from Agent to Traj: 10.000000
+[INFO] [1798402816.937724203] [NX01.mighty_node]: Use Shrinked Box: 0
+[INFO] [1798402816.937736827] [NX01.mighty_node]: Shrinked Box Size: 0.000000
+[INFO] [1798402816.937754079] [NX01.mighty_node]: Local Map Buffer: 1.000000
+[INFO] [1798402816.937770690] [NX01.mighty_node]: Center Shift Factor: 0.500000
+[INFO] [1798402816.937783965] [NX01.mighty_node]: initial_wdx: 20.000000
+[INFO] [1798402816.937802429] [NX01.mighty_node]: initial_wdy: 20.000000
+[INFO] [1798402816.937819441] [NX01.mighty_node]: initial_wdz: 3.000000
+[INFO] [1798402816.937836793] [NX01.mighty_node]: min_wdx: 10.000000
+[INFO] [1798402816.937855198] [NX01.mighty_node]: min_wdy: 10.000000
+[INFO] [1798402816.937868903] [NX01.mighty_node]: min_wdz: 2.000000
+[INFO] [1798402816.937886055] [NX01.mighty_node]: Res: 0.150000
+[INFO] [1798402816.937902947] [NX01.mighty_node]: Use Comm Delay Inflation: 1
+[INFO] [1798402816.937918425] [NX01.mighty_node]: Comm Delay Inflation Alpha: 0.200000
+[INFO] [1798402816.937936229] [NX01.mighty_node]: Comm Delay Inflation Max: 0.100000
+[INFO] [1798402816.937954523] [NX01.mighty_node]: Comm Delay Filter Alpha: 0.900000
+[INFO] [1798402816.937970723] [NX01.mighty_node]: D435 Depth Max: 10.000000
+[INFO] [1798402816.937989408] [NX01.mighty_node]: FOV Visual Depth: 10.000000
+[INFO] [1798402816.938003204] [NX01.mighty_node]: FOV Visual X Deg: 76.000000
+[INFO] [1798402816.938066171] [NX01.mighty_node]: FOV Visual Y Deg: 47.000000
+[INFO] [1798402816.938094224] [NX01.mighty_node]: Use Multiple Initial Guesses: 0
+[INFO] [1798402816.938112758] [NX01.mighty_node]: Num of Perturbations: 8
+[INFO] [1798402816.938128448] [NX01.mighty_node]: r_max: 1.000000
+[INFO] [1798402816.938146631] [NX01.mighty_node]: Horizon: 15.000000
+[INFO] [1798402816.938163854] [NX01.mighty_node]: DC: 0.010000
+[INFO] [1798402816.938181467] [NX01.mighty_node]: V Max: 4.000000
+[INFO] [1798402816.938197927] [NX01.mighty_node]: A Max: 10.000000
+[INFO] [1798402816.938215781] [NX01.mighty_node]: J Max: 30.000000
+[INFO] [1798402816.938232261] [NX01.mighty_node]: Closed Form Verbose: 0
+[INFO] [1798402816.938248632] [NX01.mighty_node]: Control Cost Weight: 0.100000
+[INFO] [1798402816.938265023] [NX01.mighty_node]: Obstacles and Agents Distance Weight: 10.000000
+[INFO] [1798402816.938283357] [NX01.mighty_node]: Time Weight: 500.000000
+[INFO] [1798402816.938300198] [NX01.mighty_node]: Position Anchor Weight: 0.000000
+[INFO] [1798402816.938317390] [NX01.mighty_node]: Static Obstacle Weight: 1000.000000
+[INFO] [1798402816.938336165] [NX01.mighty_node]: Violation of Bodyrate Constr. Weight: 0.000000
+[INFO] [1798402816.938352346] [NX01.mighty_node]: Violation of Tilt Constr. Weight: 0.000000
+[INFO] [1798402816.938370369] [NX01.mighty_node]: Violation of Thrust Constr. Weight: 0.000000
+[INFO] [1798402816.938386830] [NX01.mighty_node]: Violation of Vel Constr. Weight: 1000.000000
+[INFO] [1798402816.938405044] [NX01.mighty_node]: Violation of Aeccel Constr. Weight: 1000.000000
+[INFO] [1798402816.938427716] [NX01.mighty_node]: Violation of Jerk Constr. Weight: 1000.000000
+[INFO] [1798402816.938451781] [NX01.mighty_node]: Num Dynamic Obstacles Samples: 10
+[INFO] [1798402816.938468763] [NX01.mighty_node]: Local Traj Co: 0.200000
+[INFO] [1798402816.938486055] [NX01.mighty_node]: Local Traj Cw: 3.000000
+[INFO] [1798402816.938504079] [NX01.mighty_node]: Verbose Computation Time: 0
+[INFO] [1798402816.938519327] [NX01.mighty_node]: Drone Bbox: (0.200000, 0.200000, 0.200000)
+[INFO] [1798402816.938539214] [NX01.mighty_node]: Goal Radius: 0.500000
+[INFO] [1798402816.938556236] [NX01.mighty_node]: Goal Seen Radius: 2.000000
+[INFO] [1798402816.938592143] [NX01.mighty_node]: Init Turn BF: 80.000000
+[INFO] [1798402816.938614775] [NX01.mighty_node]: Integral Resolution: 8
+[INFO] [1798402816.938631627] [NX01.mighty_node]: Hinge Mu: 0.010000
+[INFO] [1798402816.938647627] [NX01.mighty_node]: Omega Max: 0.104720
+[INFO] [1798402816.938665801] [NX01.mighty_node]: Tilt Max Rad: 0.610865
+[INFO] [1798402816.938681801] [NX01.mighty_node]: F Min: 2.000000
+[INFO] [1798402816.938698882] [NX01.mighty_node]: F Max: 12.000000
+[INFO] [1798402816.938716956] [NX01.mighty_node]: Mass: 1.000000
+[INFO] [1798402816.938735050] [NX01.mighty_node]: Gravity: 9.810000
+[INFO] [1798402816.938752192] [NX01.mighty_node]: Fopt Threshold: 100000.000000
+[INFO] [1798402816.938770426] [NX01.mighty_node]: f_dec_coeff: 0.001000
+[INFO] [1798402816.938788890] [NX01.mighty_node]: Cautious Factor: 0.000001
+[INFO] [1798402816.938812164] [NX01.mighty_node]: Past: 3
+[INFO] [1798402816.938828414] [NX01.mighty_node]: Max Linesearch: 32
+[INFO] [1798402816.938844424] [NX01.mighty_node]: Max Iterations: 1000
+[INFO] [1798402816.938859302] [NX01.mighty_node]: g_epsilon: 0.000010
+[INFO] [1798402816.938876594] [NX01.mighty_node]: Delta: 0.000010
+[INFO] [1798402816.938894287] [NX01.mighty_node]: Traj Lifetime: 7.000000
+[INFO] [1798402816.938913964] [NX01.mighty_node]: Num Replanning Before Adapt: 10
+[INFO] [1798402816.938940473] [NX01.mighty_node]: Default K Value End: 50
+[INFO] [1798402816.938962013] [NX01.mighty_node]: Alpha K Value: 0.900000
+[INFO] [1798402816.938981029] [NX01.mighty_node]: K Value Inflation: 5.000000
+[INFO] [1798402816.938998101] [NX01.mighty_node]: Alpha Filter Dyaw: 0.100000
+[INFO] [1798402816.939016345] [NX01.mighty_node]: W Max: 1.000000
+[INFO] [1798402816.939033096] [NX01.mighty_node]: Yaw Spinning Threshold: 10000
+[INFO] [1798402816.939048064] [NX01.mighty_node]: Yaw Spinning Dyaw: 1.000000
+[INFO] [1798402816.939089311] [NX01.mighty_node]: Force Goal Z: 0
+[INFO] [1798402816.939117343] [NX01.mighty_node]: Default Goal Z: 3.000000
+[INFO] [1798402816.939136970] [NX01.mighty_node]: Debug Verbose: 0
+[INFO] [1798402820.316521773] [NX01.mighty_node]: State initialized
+Changing DroneStatus from status_=GOAL_REACHED to status_=TRAVELING
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+[1;31mLocal Optimization Failed with status: 1, fopt: 10934147.00[0m
+[1;31mLocal Optimization Failed with status: 1, fopt: 1026233.97[0m
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+[1;31mLocal Optimization Failed with status: 1, fopt: 16527457.50[0m
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+goal is not free!
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Global path's size is < 3 after trimming
+Changing DroneStatus from status_=TRAVELING to status_=GOAL_SEEN
+Changing DroneStatus from status_=GOAL_SEEN to status_=GOAL_REACHED
+[INFO] [1798402909.619939667] [rclcpp]: signal_handler(SIGINT/SIGTERM)

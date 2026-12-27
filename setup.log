@@ -1,0 +1,858 @@
+warning  libmamba [ros2-pcl-conversions-2.4.5-np2py314h11ce379_20] The following files were already present in the environment:
+    - lib/gdk-pixbuf-2.0/2.10.0/loaders.cache
+Starting >>> decomp_ros_msgs
+[-1798401202640148992.000s] colcon.colcon_ros.prefix_path.catkin WARNING The path '/workspaces/mighty-reproduction/work/install/decomp_util' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+--- stderr: decomp_ros_msgs
+CMake Warning (deprecated) at CMakeLists.txt:4 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (policy) at /workspaces/mighty-reproduction/work/root/envs/ros/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:33 (find_package)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+  CMakeLists.txt:38 (rosidl_generate_interfaces)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at /workspaces/mighty-reproduction/work/root/envs/ros/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:33 (find_package)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+  CMakeLists.txt:38 (rosidl_generate_interfaces)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+---
+Finished <<< decomp_ros_msgs [22.6s]
+Starting >>> decomp_util
+--- stderr: decomp_util
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    Python3_EXECUTABLE
+
+
+In file included from /workspaces/mighty-reproduction/work/src/DecompROS2/DecompUtil/include/decomp_util/iterative_decomp.h:8,
+                 from /workspaces/mighty-reproduction/work/src/DecompROS2/DecompUtil/test/test_iterative_decomp.cpp:2:
+/workspaces/mighty-reproduction/work/src/DecompROS2/DecompUtil/include/decomp_util/ellipsoid_decomp.h:153: warning: ignoring '#pragma omp parallel' [-Wunknown-pragmas]
+  153 |     #pragma omp parallel for
+In file included from /workspaces/mighty-reproduction/work/src/DecompROS2/DecompUtil/test/test_ellipsoid_decomp.cpp:2:
+/workspaces/mighty-reproduction/work/src/DecompROS2/DecompUtil/include/decomp_util/ellipsoid_decomp.h:153: warning: ignoring '#pragma omp parallel' [-Wunknown-pragmas]
+  153 |     #pragma omp parallel for
+---
+Finished <<< decomp_util [33.3s]
+Starting >>> dynus_interfaces
+--- stderr: dynus_interfaces
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (policy) at /workspaces/mighty-reproduction/work/root/envs/ros/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:33 (find_package)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+  CMakeLists.txt:14 (rosidl_generate_interfaces)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+CMake Warning (policy) at /workspaces/mighty-reproduction/work/root/envs/ros/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:33 (find_package)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /workspaces/mighty-reproduction/work/root/envs/ros/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+  CMakeLists.txt:14 (rosidl_generate_interfaces)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+---
+Finished <<< dynus_interfaces [25.7s]
+Starting >>> decomp_rviz_plugins
+--- stderr: decomp_rviz_plugins
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+---
+Finished <<< decomp_rviz_plugins [6.38s]
+Starting >>> decomp_test_node
+--- stderr: decomp_test_node
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+---
+Finished <<< decomp_test_node [1.01s]
+Starting >>> mighty
+--- stderr: mighty
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (policy) at CMakeLists.txt:24 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable PCL_ROOT is set to:
+
+    /workspaces/mighty-reproduction/work/root/envs/ros
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/utils.hpp:20,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:9:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2: warning: #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [-Wcpp]
+   35 | #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/utils.hpp:17,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty.hpp:23,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:9:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2: warning: #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [-Wcpp]
+   35 | #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/utils.hpp:17,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty.hpp:23,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_node.hpp:11,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:9:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2: warning: #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [-Wcpp]
+   35 | #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/utils.hpp:17,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:19,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:9,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_manager.hpp:22,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_manager.cpp:9:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2: warning: #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [-Wcpp]
+   35 | #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_node.hpp:22:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_eigen/tf2_eigen/tf2_eigen.h:32:2: warning: #warning This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead [-Wcpp]
+   32 | #warning This header is obsolete, please include tf2_eigen/tf2_eigen.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty.hpp:22:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/utils.hpp:23:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'void printStateDeque(std::deque<state>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:13:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::deque<state>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+   13 |   for (int i = 0; i < data.size(); i++)
+      |                   ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'void printStateVector(std::vector<state>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:21:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<state>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+   21 |   for (int i = 0; i < data.size(); i++)
+      |                   ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'void printElementsOfJPS(vec_Vecf<3>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:332:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  332 |   for (int i = 0; i < path.size(); i++)
+      |                   ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'std::vector<Eigen::Matrix<double, 3, 1> > samplePointsSphereWithJPS(Eigen::Vector3d&, double, Eigen::Vector3d&, vec_Vecf<3>&, int)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:351:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  351 |   for (int i = 0; i < path_sent.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:500:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  500 |   for (int i = 0; i < samples.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:383:10: warning: unused variable 'x' [-Wunused-variable]
+  383 |   double x, y, z;
+      |          ^
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:383:13: warning: unused variable 'y' [-Wunused-variable]
+  383 |   double x, y, z;
+      |             ^
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:383:16: warning: unused variable 'z' [-Wunused-variable]
+  383 |   double x, y, z;
+      |                ^
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'double normJPS(vec_Vecf<3>&, int)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:695:31: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  695 |   for (int i = index_start; i < path.size() - 1; i++)
+      |                             ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'Eigen::Vector3d getFirstIntersectionWithSphere(vec_Vecf<3>&, double, Eigen::Vector3d&, int*, bool*)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:811:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  811 |   for (int i = 0; i < path.size(); i++)
+      |                   ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'Eigen::Vector3d getLastIntersectionWithSphere(vec_Vecf<3>, double, Eigen::Vector3d)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:901:13: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  901 |   if (index == path.size() - 1)
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'double getDistancePath(vec_Vecf<3>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:922:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  922 |   for (int i = 0; i < path.size() - 1; i++)
+      |                   ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'Eigen::Vector3d getLastIntersectionWithSphere(vec_Vecf<3>, double, Eigen::Vector3d, double*)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:956:13: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  956 |   if (index == path.size() - 1)
+      |       ~~~~~~^~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:974:29: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  974 |   for (int i = index + 1; i < path.size() - 1; i++)
+      |                           ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'vec_Vecf<3> getPointsBw2Spheres(vec_Vecf<3>, double, double, Eigen::Vector3d)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:997:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  997 |   for (int i = 0; i < path.size(); i++)
+      |                   ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:992:8: warning: unused variable 'out_first_sphere' [-Wunused-variable]
+  992 |   bool out_first_sphere = false;
+      |        ^~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'vec_Vecf<3> copyJPS(vec_Vecf<3>)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:1028:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 1028 |   for (int i = 0; i < path.size(); i++)
+      |                   ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'visualization_msgs::msg::MarkerArray stateVector2ColoredMarkerArray(const std::vector<state>&, int, double, const rclcpp::Time&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:1051:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<state>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 1051 |   for (int i = 0; i < data.size(); i = i + 2)
+      |                   ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'void deleteVertexes(vec_Vecf<3>&, int)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:1082:23: warning: comparison of integer expressions of different signedness: 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+ 1082 |   if (JPS_path.size() > max_value + 1)  // If I have more than (max_value + 1) vertexes
+      |       ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_node.hpp:10:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/map_util.hpp:10,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:15:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_manager.cpp: In member function 'void DGPManager::setupDGPPlanner(const std::string&, bool, double, double, double, double, int, double, double, double, double, int, double, double)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_manager.cpp:44:105: warning: unused parameter 'res' [-Wunused-parameter]
+   44 | void DGPManager::setupDGPPlanner(const std::string &global_planner, bool global_planner_verbose, double res, double v_max, double a_max, double j_max, int dgp_timeout_duration_ms, double w_unknown, double w_align, double decay_len_cells, double w_side, int los_cells, double min_len, double min_turn)
+      |                                                                                                  ~~~~~~~^~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_manager.cpp: In member function 'bool DGPManager::cvxEllipsoidDecomp(const state&, vec_Vecf<3>&, std::vector<LinearConstraint<3> >&, vec_E<Polyhedron<3> >&, bool)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_manager.cpp:330:50: warning: unused parameter 'A' [-Wunused-parameter]
+  330 | bool DGPManager::cvxEllipsoidDecomp(const state &A, const vec_Vecf<3> &path,
+      |                                     ~~~~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_manager.cpp: In member function 'void DGPManager::updateMap(double, double, double, const Vec3f&, const pcl::PointCloud<pcl::PointXYZ>::ConstPtr&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_manager.cpp:428:10: warning: unused variable 'elapsed_time' [-Wunused-variable]
+  428 |     auto elapsed_time = std::chrono::duration_cast<std::chrono::milliseconds>(end_time - start_time).count();
+      |          ^~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp: In member function 'void MIGHTY::startAdaptKValue()':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:100:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  100 |   for (int i = 0; i < store_computation_times_.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp: In member function 'bool MIGHTY::planLocalTrajectory(vec_Vecf<3>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:716:29: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, -1, 1> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  716 |       for (int idx = 0; idx < list_z_subopt_.size(); ++idx)
+      |                         ~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp: In member function 'bool MIGHTY::generateLocalTrajectory(const state&, double, vec_Vec3f&, double&, double&, std::shared_ptr<lbfgs::SolverLBFGS>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:832:26: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+  832 |     for (size_t i = 0; i < size_of_list_z0; ++i)
+      |                        ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:868:26: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+  868 |     for (size_t i = 0; i < size_of_list_z0; ++i)
+      |                        ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:901:26: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+  901 |     for (size_t i = 0; i < size_of_list_z0; ++i)
+      |                        ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:903:36: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+  903 |       if (list_status[i] >= 0 && i != best_index && list_fopt[i] < planner_params_.BIG * 0.9)
+      |                                  ~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:755:9: warning: unused variable 'mean_point' [-Wunused-variable]
+  755 |   Vec3f mean_point;
+      |         ^~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp: In member function 'bool MIGHTY::appendToPlan()':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:967:41: warning: comparison of integer expressions of different signedness: 'std::vector<double>::size_type' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+  967 |     if (store_computation_times_.size() < par_.num_replanning_before_adapt)
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp: In member function 'void MIGHTY::applyInitiPoseTransform(PieceWisePol&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:1603:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 4, 1> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 1603 |   for (int i = 0; i < pwp.coeff_x.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp: In member function 'void MIGHTY::applyInitiPoseInverseTransform(PieceWisePol&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty.cpp:1631:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 4, 1> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 1631 |   for (int i = 0; i < pwp.coeff_x.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:17:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'std_msgs::msg::ColorRGBA color(int)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:227:1: warning: control reaches end of non-void function [-Wreturn-type]
+  227 | }
+      | ^
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_node.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_node.hpp:95:152: warning: 'sensor_msgs::msg::PointCloud2_<std::allocator<void> >::ConstPtr' is deprecated [-Wdeprecated-declarations]
+   95 |         void mapCallback(const sensor_msgs::msg::PointCloud2::ConstPtr &pcl2ptr_map_ros, const sensor_msgs::msg::PointCloud2::ConstPtr &pcl2ptr_unk_ros);
+      |                                                                                                                                                        ^
+In file included from /workspaces/mighty-reproduction/work/root/envs/ros/include/sensor_msgs/sensor_msgs/msg/point_cloud2.hpp:7,
+                 from /workspaces/mighty-reproduction/work/install/decomp_rviz_plugins/include/decomp_rviz_plugins/data_ros_utils.hpp:7,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_manager.hpp:13,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty.hpp:24:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/sensor_msgs/sensor_msgs/msg/detail/point_cloud2__struct.hpp:195:5: note: declared here
+  195 |     ConstPtr;
+      |     ^~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/logging.hpp:24,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/client.hpp:40,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/callback_group.hpp:24,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/any_executable.hpp:20,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/executor_options.hpp:20,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/executor.hpp:37,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_node.hpp:9:
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp: In member function 'void mighty::MIGHTY_NODE::printParameters()':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:507:35: warning: format '%d' expects argument of type 'int', but argument 5 has type 'std::string' {aka 'std::__cxx11::basic_string<char>'} [-Wformat=]
+  507 |   RCLCPP_INFO(this->get_logger(), "Vehicle Type: %d", par_.vehicle_type);
+      |                                   ^~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:507:51: note: format string is defined here
+  507 |   RCLCPP_INFO(this->get_logger(), "Vehicle Type: %d", par_.vehicle_type);
+      |                                                  ~^
+      |                                                   |
+      |                                                   int
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp: In member function 'void mighty::MIGHTY_NODE::convertDynTrajMsg2DynTraj(const dynus_interfaces::msg::DynTraj&, std::shared_ptr<dynTraj>&, double)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:1070:27: warning: statement has no effect [-Wunused-value]
+ 1070 |     -msg.header.stamp.sec + msg.header.stamp.nanosec * 1e-9;
+      |     ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp: In member function 'void mighty::MIGHTY_NODE::publisCps()':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:1098:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 6> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 1098 |   for (int seg = 0; seg < cps_.size(); seg++)
+      |                     ~~~~^~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp: In member function 'void mighty::MIGHTY_NODE::publishStaticPushPoints()':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:1183:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 1183 |   for (int idx = 0; idx < static_push_points_.size(); idx++)
+      |                     ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp: In member function 'void mighty::MIGHTY_NODE::createMarkerArrayFromVec_Vec3f(const vec_Vec3f&, const std_msgs::msg::ColorRGBA&, int, double, visualization_msgs::msg::MarkerArray*)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:1753:102: warning: unused parameter 'scale' [-Wunused-parameter]
+ 1753 |     const vec_Vec3f &occupied_cells, const std_msgs::msg::ColorRGBA &color, int namespace_id, double scale, visualization_msgs::msg::MarkerArray *marker_array)
+      |                                                                                               ~~~~~~~^~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp: In member function 'void mighty::MIGHTY_NODE::clearMarkerArray(visualization_msgs::msg::MarkerArray&, rclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > >::SharedPtr)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:1795:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<visualization_msgs::msg::Marker_<std::allocator<void> >, std::allocator<visualization_msgs::msg::Marker_<std::allocator<void> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 1795 |   for (int i = 0; i < path_marker.markers.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/mighty_node.cpp:1893:59: warning: 'sensor_msgs::msg::PointCloud2_<std::allocator<void> >::ConstPtr' is deprecated [-Wdeprecated-declarations]
+ 1893 |     const sensor_msgs::msg::PointCloud2::ConstPtr &unk_msg)
+      |                                                           ^
+/workspaces/mighty-reproduction/work/root/envs/ros/include/sensor_msgs/sensor_msgs/msg/detail/point_cloud2__struct.hpp:195:5: note: declared here
+  195 |     ConstPtr;
+      |     ^~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp: In function 'vec_Vecf<3> getPointsBw2Spheres(vec_Vecf<3>, double, double, Eigen::Vector3d)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:1018:46: warning: 'index_1st_point_outside_Sa' may be used uninitialized [-Wmaybe-uninitialized]
+ 1018 |   for (int i = index_1st_point_outside_Sa; i <= index_last_point_inside_Sb; i++)
+      |                                            ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:994:7: note: 'index_1st_point_outside_Sa' was declared here
+  994 |   int index_1st_point_outside_Sa;
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:1018:46: warning: 'index_last_point_inside_Sb' may be used uninitialized [-Wmaybe-uninitialized]
+ 1018 |   for (int i = index_1st_point_outside_Sa; i <= index_last_point_inside_Sb; i++)
+      |                                            ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/utils.cpp:995:7: note: 'index_last_point_inside_Sb' was declared here
+  995 |   int index_last_point_inside_Sb;
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/utils.hpp:17,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:19,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:9,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_planner.cpp:9:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2: warning: #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [-Wcpp]
+   35 | #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:17:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:17:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/install/decomp_util/share/decomp_util/cmake/../../../include/decomp_util/line_segment.h:8,
+                 from /workspaces/mighty-reproduction/work/install/decomp_util/share/decomp_util/cmake/../../../include/decomp_util/ellipsoid_decomp.h:9,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_manager.hpp:14:
+/workspaces/mighty-reproduction/work/install/decomp_util/share/decomp_util/cmake/../../../include/decomp_util/decomp_base.h: In instantiation of 'void DecompBase<Dim>::shrink(double) [with int Dim = 3]':
+/workspaces/mighty-reproduction/work/install/decomp_util/share/decomp_util/cmake/../../../include/decomp_util/decomp_base.h:64:18:   required from here
+   64 |     virtual void shrink(double shrink_distance) {}
+      |                  ^~~~~~
+/workspaces/mighty-reproduction/work/install/decomp_util/share/decomp_util/cmake/../../../include/decomp_util/decomp_base.h:64:32: warning: unused parameter 'shrink_distance' [-Wunused-parameter]
+   64 |     virtual void shrink(double shrink_distance) {}
+      |                         ~~~~~~~^~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/map_util.hpp:10,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:15:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp: In constructor 'DGPPlanner::DGPPlanner(std::string, bool, double, double, double, int, double, double, double, double, int, double, double)':
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:85:15: warning: 'DGPPlanner::global_planner_' will be initialized after [-Wreorder]
+   85 |   std::string global_planner_;
+      |               ^~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:82:8: warning:   'bool DGPPlanner::planner_verbose_' [-Wreorder]
+   82 |   bool planner_verbose_;
+      |        ^~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_planner.cpp:13:1: warning:   when initialized here [-Wreorder]
+   13 | DGPPlanner::DGPPlanner(std::string global_planner, bool verbose, double v_max, double a_max, double j_max, int dgp_timeout_duration_ms, double w_unknown, double w_align, double decay_len_cells, double w_side, int los_cells, double min_len, double min_turn) : global_planner_(global_planner), planner_verbose_(verbose), v_max_(v_max), a_max_(a_max), j_max_(j_max), dgp_timeout_duration_ms_(dgp_timeout_duration_ms), w_unknown_(w_unknown), w_align_(w_align), decay_len_cells_(decay_len_cells), w_side_(w_side), los_cells_(los_cells), min_len_(min_len), min_turn_(min_turn)
+      | ^~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:100:10: warning: 'DGPPlanner::j_max_' will be initialized after [-Wreorder]
+  100 |   double j_max_;
+      |          ^~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:95:7: warning:   'int DGPPlanner::dgp_timeout_duration_ms_' [-Wreorder]
+   95 |   int dgp_timeout_duration_ms_ = 1000;
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_planner.cpp:13:1: warning:   when initialized here [-Wreorder]
+   13 | DGPPlanner::DGPPlanner(std::string global_planner, bool verbose, double v_max, double a_max, double j_max, int dgp_timeout_duration_ms, double w_unknown, double w_align, double decay_len_cells, double w_side, int los_cells, double min_len, double min_turn) : global_planner_(global_planner), planner_verbose_(verbose), v_max_(v_max), a_max_(a_max), j_max_(j_max), dgp_timeout_duration_ms_(dgp_timeout_duration_ms), w_unknown_(w_unknown), w_align_(w_align), decay_len_cells_(decay_len_cells), w_side_(w_side), los_cells_(los_cells), min_len_(min_len), min_turn_(min_turn)
+      | ^~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:108:10: warning: 'DGPPlanner::w_unknown_' will be initialized after [-Wreorder]
+  108 |   double w_unknown_ = 1.0;
+      |          ^~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/dgp_planner.hpp:103:10: warning:   'double DGPPlanner::w_align_' [-Wreorder]
+  103 |   double w_align_ = 60.0;        // weight for alignment with start velocity
+      |          ^~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/dgp_planner.cpp:13:1: warning:   when initialized here [-Wreorder]
+   13 | DGPPlanner::DGPPlanner(std::string global_planner, bool verbose, double v_max, double a_max, double j_max, int dgp_timeout_duration_ms, double w_unknown, double w_align, double decay_len_cells, double w_side, int los_cells, double min_len, double min_turn) : global_planner_(global_planner), planner_verbose_(verbose), v_max_(v_max), a_max_(a_max), j_max_(j_max), dgp_timeout_duration_ms_(dgp_timeout_duration_ms), w_unknown_(w_unknown), w_align_(w_align), decay_len_cells_(decay_len_cells), w_side_(w_side), los_cells_(los_cells), min_len_(min_len), min_turn_(min_turn)
+      | ^~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:17:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:17:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/utils.hpp:17,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:9:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2: warning: #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [-Wcpp]
+   35 | #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/utils.hpp:17,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:19,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2: warning: #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [-Wcpp]
+   35 | #warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  ^~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/map_util.hpp:10,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:15:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp: In constructor 'mighty::GraphSearch::GraphSearch(const int*, const std::shared_ptr<mighty::MapUtil<3> >&, int, int, int, double, bool, std::string, double, double, double, double)':
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:305:43: warning: 'mighty::GraphSearch::map_util_' will be initialized after [-Wreorder]
+  305 |     std::shared_ptr<mighty::VoxelMapUtil> map_util_;
+      |                                           ^~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:274:9: warning:   'int mighty::GraphSearch::xDim_' [-Wreorder]
+  274 |     int xDim_, yDim_, zDim_;
+      |         ^~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:13:1: warning:   when initialized here [-Wreorder]
+   13 | GraphSearch::GraphSearch(const int *cMap, const std::shared_ptr<mighty::VoxelMapUtil> &map_util, int xDim, int yDim, int zDim, double eps, bool verbose, std::string global_planner, double w_unknown, double w_align, double decay_len_cells, double w_side) : cMap_(cMap), map_util_(map_util), xDim_(xDim), yDim_(yDim), zDim_(zDim), eps_(eps), verbose_(verbose), global_planner_(global_planner), w_unknown_(w_unknown), w_align_(w_align), decay_len_cells_(decay_len_cells), w_side_(w_side)
+      | ^~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:302:17: warning: 'mighty::GraphSearch::global_planner_' will be initialized after [-Wreorder]
+  302 |     std::string global_planner_;
+      |                 ^~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:282:18: warning:   'const double mighty::GraphSearch::w_unknown_' [-Wreorder]
+  282 |     const double w_unknown_ = 1.5; // cost for unknown cells, in multiples of base cost (1 for orthogonal step)
+      |                  ^~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:13:1: warning:   when initialized here [-Wreorder]
+   13 | GraphSearch::GraphSearch(const int *cMap, const std::shared_ptr<mighty::VoxelMapUtil> &map_util, int xDim, int yDim, int zDim, double eps, bool verbose, std::string global_planner, double w_unknown, double w_align, double decay_len_cells, double w_side) : cMap_(cMap), map_util_(map_util), xDim_(xDim), yDim_(yDim), zDim_(zDim), eps_(eps), verbose_(verbose), global_planner_(global_planner), w_unknown_(w_unknown), w_align_(w_align), decay_len_cells_(decay_len_cells), w_side_(w_side)
+      | ^~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp: In member function 'void mighty::GraphSearch::updateGValues()':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:365:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<std::shared_ptr<mighty::State>, std::allocator<std::shared_ptr<mighty::State> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  365 |   for (int i = 0; i < path_.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:372:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  372 |   for (int i = 0; i < path_float.size(); i++)
+      |                   ~~^~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp: In member function 'void mighty::GraphSearch::getSucc(const mighty::StatePtr&, std::vector<int, std::allocator<int> >&, std::vector<double>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:671:16: warning: unused variable 'vref_n' [-Wunused-variable]
+  671 |   const double vref_n = vref.norm();
+      |                ^~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/utils.hpp:20:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver.hpp:26,
+                 from /workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:9:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::eval(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:626:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  626 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'Eigen::Vector3d PieceWisePol::velocity(double) const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:671:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  671 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp: In member function 'void PieceWisePol::print() const':
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:732:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  732 |     for (int i = 0; i < times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:737:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double>::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  737 |     for (int i = 0; i < (times.size() - 1); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'dynus_interfaces::msg::PWPTraj mighty_utils::convertPwp2PwpMsg(const PieceWisePol&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:18:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+   18 |     for (int i = 0; i < pwp.times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'PieceWisePol mighty_utils::convertPwpMsg2Pwp(const dynus_interfaces::msg::PWPTraj&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:70:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<double, std::allocator<double> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+   70 |     for (int i = 0; i < pwp_msg.times.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:75:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<dynus_interfaces::msg::CoeffPoly3_<std::allocator<void> >, std::allocator<dynus_interfaces::msg::CoeffPoly3_<std::allocator<void> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+   75 |     for (int i = 0; i < pwp_msg.coeff_x.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'std::vector<Eigen::Matrix<double, 3, 4> > mighty_utils::convertCoefficients2ControlPoints(const PieceWisePol&, const Eigen::Matrix<double, 4, 4>&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:339:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 4, 1> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  339 |     for (int i = 0; i < pwp.coeff_x.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'Eigen::Vector3d mighty_utils::projectPointToBox(Eigen::Vector3d&, Eigen::Vector3d&, double, double, double)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:487:9: warning: unused variable 'axis' [-Wunused-variable]
+  487 |     int axis; // 1 is x, 2 is y, 3 is z
+      |         ^~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'void mighty_utils::convertMarkerArray2Vec_Vec_Vecf3(const visualization_msgs::msg::MarkerArray&, std::vector<std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > > >&, std::vector<double, std::allocator<double> >&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:542:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<visualization_msgs::msg::Marker_<std::allocator<void> >, std::allocator<visualization_msgs::msg::Marker_<std::allocator<void> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  542 |     for (int i = 0; i < marker_array.markers.size(); i++)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:557:25: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<geometry_msgs::msg::Point_<std::allocator<void> >, std::allocator<geometry_msgs::msg::Point_<std::allocator<void> > > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  557 |       for (int j = 0; j < marker_array.markers[i].points.size(); j++)
+      |                       ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'void mighty_utils::createMoreVertexes(vec_Vecf<3>&, double)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:575:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  575 |     for (int j = 0; j < path.size() - 1; j++)
+      |                     ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'void mighty_utils::findVelocitiesInPath(vec_Vecf<3>&, vec_Vecf<3>&, const state&, const Eigen::Vector3d&, bool)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:641:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  641 |     for (int i = 0; i < path.size() - 2; i++)
+      |                     ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:666:32: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+  666 |         if (direction01[j] > 0 && direction12[j] > 0 || direction01[j] == 0 && direction12[j] > 0 || direction01[j] > 0 && direction12[j] == 0)
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:666:121: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+  666 |         if (direction01[j] > 0 && direction12[j] > 0 || direction01[j] == 0 && direction12[j] > 0 || direction01[j] > 0 && direction12[j] == 0)
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:703:32: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+  703 |         if (direction01[j] < 0 && direction12[j] < 0 || direction01[j] == 0 && direction12[j] < 0 || direction01[j] < 0 && direction12[j] == 0)
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:703:121: warning: suggest parentheses around '&&' within '||' [-Wparentheses]
+  703 |         if (direction01[j] < 0 && direction12[j] < 0 || direction01[j] == 0 && direction12[j] < 0 || direction01[j] < 0 && direction12[j] == 0)
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:631:133: warning: unused parameter 'verbose' [-Wunused-parameter]
+  631 |   void findVelocitiesInPath(const vec_Vecf<3> &path, vec_Vecf<3> &velocities, const state &A, const Eigen::Vector3d &v_max_3d, bool verbose)
+      |                                                                                                                                ~~~~~^~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp: In function 'std::vector<double, std::allocator<double> > mighty_utils::getTravelTimes(vec_Vecf<3>&, const state&, bool, const Eigen::Vector3d&, const Eigen::Vector3d&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/utils.cpp:786:23: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<Eigen::Matrix<double, 3, 1>, Eigen::aligned_allocator<Eigen::Matrix<double, 3, 1> > >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+  786 |     for (int i = 0; i < path.size() - 1; i++)
+      |                     ~~^~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp: In member function 'void lbfgs::SolverLBFGS::prepareSolverForReplan(double, const vec_Vec3f&, const std::vector<LinearConstraint<3> >&, const std::vector<std::shared_ptr<dynTraj> >&, const state&, const state&, double&, bool, bool)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:893:47: warning: unused parameter 'use_multiple_initial_guesses' [-Wunused-parameter]
+  893 |                                          bool use_multiple_initial_guesses)
+      |                                          ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp: In static member function 'static int lbfgs::SolverLBFGS::progressCallback(void*, const Eigen::VectorXd&, const Eigen::VectorXd&, double, double, int, int)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2689:11: warning: unused parameter 'instance' [-Wunused-parameter]
+ 2689 |     void *instance,
+      |     ~~~~~~^~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2690:28: warning: unused parameter 'z' [-Wunused-parameter]
+ 2690 |     const Eigen::VectorXd &z,
+      |     ~~~~~~~~~~~~~~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2691:28: warning: unused parameter 'g' [-Wunused-parameter]
+ 2691 |     const Eigen::VectorXd &g,
+      |     ~~~~~~~~~~~~~~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2692:18: warning: unused parameter 'f' [-Wunused-parameter]
+ 2692 |     const double f,
+      |     ~~~~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2693:18: warning: unused parameter 'step' [-Wunused-parameter]
+ 2693 |     const double step,
+      |     ~~~~~~~~~~~~~^~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2694:15: warning: unused parameter 'k' [-Wunused-parameter]
+ 2694 |     const int k,
+      |     ~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2695:15: warning: unused parameter 'ls' [-Wunused-parameter]
+ 2695 |     const int ls)
+      |     ~~~~~~~~~~^~
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp: In member function 'void lbfgs::SolverLBFGS::dJ_dyn_dz(const lbfgs::VecXd&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<std::array<Eigen::Matrix<double, 3, 1>, 6> >&, const std::vector<double>&, lbfgs::VecXd&) const':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:2856:54: warning: unused parameter 'P' [-Wunused-parameter]
+ 2856 |                             const std::vector<Vec3> &P,
+      |                             ~~~~~~~~~~~~~~~~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp: In member function 'void lbfgs::SolverLBFGS::dJ_jerk_dz(const lbfgs::VecXd&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<std::array<Eigen::Matrix<double, 3, 1>, 6> >&, const std::vector<double>&, lbfgs::VecXd&) const':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:3144:55: warning: unused parameter 'P' [-Wunused-parameter]
+ 3144 |                              const std::vector<Vec3> &P,
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp: In member function 'void lbfgs::SolverLBFGS::dJ_limits_and_static_dz(const lbfgs::VecXd&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<std::array<Eigen::Matrix<double, 3, 1>, 6> >&, const std::vector<double>&, lbfgs::VecXd&) const':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:3257:68: warning: unused parameter 'P' [-Wunused-parameter]
+ 3257 |                                           const std::vector<Vec3> &P,
+      |                                           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp: In member function 'void lbfgs::SolverLBFGS::sanityCheck() const':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver.cpp:3634:12: warning: comparison of integer expressions of different signedness: 'const int' and 'std::vector<Eigen::Matrix<double, 3, 1> >::size_type' {aka 'long unsigned int'} [-Wsign-compare]
+ 3634 |     if (M_ != global_wps_.size() - 1)
+      |         ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:17:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp: In member function 'void mighty::JPS2DNeib::Neib(int, int, int, int, int&, int&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:990:5: warning: this statement may fall through [-Wimplicit-fallthrough=]
+  990 |     switch (dev)
+      |     ^~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1025:3: note: here
+ 1025 |   case 1:
+      |   ^~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp: In member function 'void mighty::JPS3DNeib::Neib(int, int, int, int, int, int&, int&, int&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1125:5: warning: this statement may fall through [-Wimplicit-fallthrough=]
+ 1125 |     switch (dev)
+      |     ^~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1258:3: note: here
+ 1258 |   case 1:
+      |   ^~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1264:5: warning: this statement may fall through [-Wimplicit-fallthrough=]
+ 1264 |     switch (dev)
+      |     ^~~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1302:3: note: here
+ 1302 |   case 3:
+      |   ^~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp: In member function 'void mighty::JPS3DNeib::FNeib(int, int, int, int, int, int&, int&, int&, int&, int&, int&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1414:5: warning: this statement may fall through [-Wimplicit-fallthrough=]
+ 1414 |     if (dx == 0)
+      |     ^~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:1723:3: note: here
+ 1723 |   case 3:
+      |   ^~~~
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/mighty_type.hpp:17:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+In constructor 'mighty::State::State(mighty::State&&)',
+    inlined from 'void std::_Construct(_Tp*, _Args&& ...) [with _Tp = mighty::State; _Args = {mighty::State}]' at /workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/c++/bits/stl_construct.h:133:7,
+    inlined from 'static void std::allocator_traits<std::allocator<void> >::construct(allocator_type&, _Up*, _Args&& ...) [with _Up = mighty::State; _Args = {mighty::State}]' at /workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/c++/bits/alloc_traits.h:805:19,
+    inlined from 'std::_Sp_counted_ptr_inplace<_Tp, _Alloc, _Lp>::_Sp_counted_ptr_inplace(_Alloc, _Args&& ...) [with _Args = {mighty::State}; _Tp = mighty::State; _Alloc = std::allocator<void>; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]' at /workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/c++/bits/shared_ptr_base.h:606:39,
+    inlined from 'std::__shared_count<_Lp>::__shared_count(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [with _Tp = mighty::State; _Alloc = std::allocator<void>; _Args = {mighty::State}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]' at /workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/c++/bits/shared_ptr_base.h:969:16,
+    inlined from 'std::__shared_ptr<_Tp, _Lp>::__shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<void>; _Args = {mighty::State}; _Tp = mighty::State; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic]' at /workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/c++/bits/shared_ptr_base.h:1719:14,
+    inlined from 'std::shared_ptr<_Tp>::shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<void>; _Args = {mighty::State}; _Tp = mighty::State]' at /workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/c++/bits/shared_ptr.h:463:59,
+    inlined from 'std::shared_ptr<typename std::enable_if<(! std::is_array<_Tp>::value), _Tp>::type> std::make_shared(_Args&& ...) [with _Tp = mighty::State; _Args = {mighty::State}]' at /workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/c++/bits/shared_ptr.h:1008:39,
+    inlined from 'void mighty::GraphSearch::updateGValues()' at /workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:375:128:
+/workspaces/mighty-reproduction/work/src/mighty/include/dgp/graph_search.hpp:49:10: warning: '<unnamed>.mighty::State::h' may be used uninitialized [-Wmaybe-uninitialized]
+   49 |   struct State
+      |          ^~~~~
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp: In member function 'void mighty::GraphSearch::updateGValues()':
+/workspaces/mighty-reproduction/work/src/mighty/src/dgp/graph_search.cpp:375:127: note: '<anonymous>' declared here
+  375 |     StatePtr temp_ptr = std::make_shared<State>(State(coordToId(temp(0), temp(1), temp(2)), temp(0), temp(1), temp(2), 0, 0, 0)); // for now dx, dy, dz are 0 (TODO: this could be problematic?)
+      |                                                                                                                               ^
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver_utils.cpp: In function 'void lbfgs_solver_utils::eval_traj(const std::vector<std::array<Eigen::Matrix<double, 3, 1>, 6> >&, const std::vector<double>&, int, std::vector<Eigen::Matrix<double, 3, 1> >&)':
+/workspaces/mighty-reproduction/work/src/mighty/src/mighty/lbfgs_solver_utils.cpp:219:19: warning: unused variable 'M' [-Wunused-variable]
+  219 |         const int M = static_cast<int>(CP.size());
+      |                   ^
+In file included from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver.hpp:18:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp: At global scope:
+/workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver_utils.hpp:62:19: warning: 'double lbfgs_solver_utils::binomial(int, int)' declared 'static' but never defined [-Wunused-function]
+   62 |     static double binomial(int n, int k);
+      |                   ^~~~~~~~
+In file included from /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:351,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/Core:25,
+                 from /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/Dense:1,
+                 from /workspaces/mighty-reproduction/work/src/mighty/include/mighty/lbfgs_solver.hpp:16:
+In function '__m128d _mm_loadu_pd(const double*)',
+    inlined from 'Packet Eigen::internal::ploadu(const typename unpacket_traits<T>::type*) [with Packet = __vector(2) double]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h:1375:22,
+    inlined from 'Packet Eigen::internal::ploadt(const typename unpacket_traits<T>::type*) [with Packet = __vector(2) double; int Alignment = 0]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/GenericPacketMath.h:1407:26,
+    inlined from 'PacketType Eigen::internal::mapbase_evaluator<Derived, PlainObjectType>::packet(Eigen::Index) const [with int LoadMode = 0; PacketType = __vector(2) double; Derived = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; PlainObjectType = Eigen::Matrix<double, -1, 1, 0, 3, 1>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/CoreEvaluators.h:1273:40,
+    inlined from 'PacketType Eigen::internal::inner_product_evaluator<Func, Lhs, Rhs>::packet(Eigen::Index) const [with PacketType = __vector(2) double; int LhsMode = 0; int RhsMode = 0; Func = Eigen::internal::scalar_inner_product_op<double, double, false>; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:94:68,
+    inlined from 'static Eigen::internal::inner_product_impl<Evaluator, true>::Scalar Eigen::internal::inner_product_impl<Evaluator, true>::run(const Evaluator&) [with Evaluator = Eigen::internal::inner_product_evaluator<Eigen::internal::scalar_inner_product_op<double, double, false>, Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false> >]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:148:65,
+    inlined from 'static Eigen::internal::default_inner_product_impl<Lhs, Rhs, Conj>::result_type Eigen::internal::default_inner_product_impl<Lhs, Rhs, Conj>::run(const Eigen::MatrixBase<Derived>&, const Eigen::MatrixBase<Rhs>&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; bool Conj = false]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:250:46,
+    inlined from 'static void Eigen::internal::generic_product_impl<Lhs, Rhs, Eigen::DenseShape, Eigen::DenseShape, 6>::evalTo(Dst&, const Lhs&, const Rhs&) [with Dst = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/ProductEvaluators.h:241:35,
+    inlined from 'static void Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename std::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct)), void>::type>::run(DstXprType&, const SrcXprType&, const Eigen::internal::assign_op<Scalar, Scalar>&) [with DstXprType = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; int Options = 0; Scalar = double]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/ProductEvaluators.h:133:43,
+    inlined from 'constexpr void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Src = Eigen::Product<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>, 0>; Func = assign_op<double, double>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/AssignEvaluator.h:920:51,
+    inlined from 'ExpressionType& Eigen::NoAlias<ExpressionType, StorageBase>::operator=(const StorageBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>, 0>; ExpressionType = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; StorageBase = Eigen::MatrixBase]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/NoAlias.h:42:29,
+    inlined from 'void Eigen::MatrixBase<Derived>::applyHouseholderOnTheLeft(const EssentialPart&, const Scalar&, Scalar*) [with EssentialPart = Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false>; Derived = Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/Householder.h:113:19,
+    inlined from 'void Eigen::HouseholderSequence<VectorsType, CoeffsType, Side>::applyThisOnTheLeft(Dest&, Workspace&, bool) const [with Dest = Eigen::Matrix<double, 3, 1>; Workspace = Eigen::Matrix<double, 1, 1, 1, 1, 1>; VectorsType = Eigen::Matrix<double, 3, 3>; CoeffsType = Eigen::Matrix<double, 3, 1>; int Side = 1]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:368:44,
+    inlined from 'void Eigen::HouseholderSequence<VectorsType, CoeffsType, Side>::applyThisOnTheLeft(Dest&, bool) const [with Dest = Eigen::Matrix<double, 3, 1>; VectorsType = Eigen::Matrix<double, 3, 3>; CoeffsType = Eigen::Matrix<double, 3, 1>; int Side = 1]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:324:23,
+    inlined from 'void Eigen::MatrixBase<Derived>::applyOnTheLeft(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::HouseholderSequence<Eigen::Matrix<double, 3, 3>, Eigen::Matrix<double, 3, 1>, 1>; Derived = Eigen::Matrix<double, 3, 1>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/MatrixBase.h:540:37,
+    inlined from 'void Eigen::ColPivHouseholderQR<MatrixType, PermutationIndex>::_solve_impl(const RhsType&, DstType&) const [with RhsType = Eigen::Matrix<double, 3, 1>; DstType = Eigen::Matrix<double, 3, 1>; MatrixType_ = Eigen::Matrix<double, 3, 3>; PermutationIndex_ = int]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/QR/ColPivHouseholderQR.h:598:19:
+/workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/emmintrin.h:135:24: warning: array subscript 1 is outside array bounds of 'double [3]' [-Warray-bounds=]
+  135 |   return *(__m128d_u *)__P;
+      |                        ^~~
+In file included from /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/Core:340:
+/workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/DenseStorage.h: In member function 'void Eigen::ColPivHouseholderQR<MatrixType, PermutationIndex>::_solve_impl(const RhsType&, DstType&) const [with RhsType = Eigen::Matrix<double, 3, 1>; DstType = Eigen::Matrix<double, 3, 1>; MatrixType_ = Eigen::Matrix<double, 3, 3>; PermutationIndex_ = int]':
+/workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/DenseStorage.h:69:41: note: at offset [16, 24] into object 'Eigen::internal::plain_array<double, 3, 0, 0>::array' of size 24
+   69 |   EIGEN_ALIGN_TO_BOUNDARY(alignof(T)) T array[Size];
+      |                                         ^~~~~
+In function '__m128d _mm_loadu_pd(const double*)',
+    inlined from 'Packet Eigen::internal::ploadu(const typename unpacket_traits<T>::type*) [with Packet = __vector(2) double]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h:1375:22,
+    inlined from 'Packet Eigen::internal::ploadt(const typename unpacket_traits<T>::type*) [with Packet = __vector(2) double; int Alignment = 0]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/GenericPacketMath.h:1407:26,
+    inlined from 'PacketType Eigen::internal::mapbase_evaluator<Derived, PlainObjectType>::packet(Eigen::Index) const [with int LoadMode = 0; PacketType = __vector(2) double; Derived = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; PlainObjectType = Eigen::Matrix<double, -1, 1, 0, 3, 1>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/CoreEvaluators.h:1273:40,
+    inlined from 'PacketType Eigen::internal::inner_product_evaluator<Func, Lhs, Rhs>::packet(Eigen::Index) const [with PacketType = __vector(2) double; int LhsMode = 0; int RhsMode = 0; Func = Eigen::internal::scalar_inner_product_op<double, double, false>; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:94:68,
+    inlined from 'static Eigen::internal::inner_product_impl<Evaluator, true>::Scalar Eigen::internal::inner_product_impl<Evaluator, true>::run(const Evaluator&) [with Evaluator = Eigen::internal::inner_product_evaluator<Eigen::internal::scalar_inner_product_op<double, double, false>, Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false> >]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:149:65,
+    inlined from 'static Eigen::internal::default_inner_product_impl<Lhs, Rhs, Conj>::result_type Eigen::internal::default_inner_product_impl<Lhs, Rhs, Conj>::run(const Eigen::MatrixBase<Derived>&, const Eigen::MatrixBase<Rhs>&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; bool Conj = false]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:250:46,
+    inlined from 'static void Eigen::internal::generic_product_impl<Lhs, Rhs, Eigen::DenseShape, Eigen::DenseShape, 6>::evalTo(Dst&, const Lhs&, const Rhs&) [with Dst = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/ProductEvaluators.h:241:35,
+    inlined from 'static void Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename std::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct)), void>::type>::run(DstXprType&, const SrcXprType&, const Eigen::internal::assign_op<Scalar, Scalar>&) [with DstXprType = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; int Options = 0; Scalar = double]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/ProductEvaluators.h:133:43,
+    inlined from 'constexpr void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Src = Eigen::Product<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>, 0>; Func = assign_op<double, double>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/AssignEvaluator.h:920:51,
+    inlined from 'ExpressionType& Eigen::NoAlias<ExpressionType, StorageBase>::operator=(const StorageBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>, 0>; ExpressionType = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; StorageBase = Eigen::MatrixBase]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/NoAlias.h:42:29,
+    inlined from 'void Eigen::MatrixBase<Derived>::applyHouseholderOnTheLeft(const EssentialPart&, const Scalar&, Scalar*) [with EssentialPart = Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false>; Derived = Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/Householder.h:113:19,
+    inlined from 'void Eigen::HouseholderSequence<VectorsType, CoeffsType, Side>::applyThisOnTheLeft(Dest&, Workspace&, bool) const [with Dest = Eigen::Matrix<double, 3, 1>; Workspace = Eigen::Matrix<double, 1, 1, 1, 1, 1>; VectorsType = Eigen::Matrix<double, 3, 3>; CoeffsType = Eigen::Matrix<double, 3, 1>; int Side = 1]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:368:44,
+    inlined from 'void Eigen::HouseholderSequence<VectorsType, CoeffsType, Side>::applyThisOnTheLeft(Dest&, bool) const [with Dest = Eigen::Matrix<double, 3, 1>; VectorsType = Eigen::Matrix<double, 3, 3>; CoeffsType = Eigen::Matrix<double, 3, 1>; int Side = 1]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:324:23,
+    inlined from 'void Eigen::MatrixBase<Derived>::applyOnTheLeft(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::HouseholderSequence<Eigen::Matrix<double, 3, 3>, Eigen::Matrix<double, 3, 1>, 1>; Derived = Eigen::Matrix<double, 3, 1>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/MatrixBase.h:540:37,
+    inlined from 'void Eigen::ColPivHouseholderQR<MatrixType, PermutationIndex>::_solve_impl(const RhsType&, DstType&) const [with RhsType = Eigen::Matrix<double, 3, 1>; DstType = Eigen::Matrix<double, 3, 1>; MatrixType_ = Eigen::Matrix<double, 3, 3>; PermutationIndex_ = int]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/QR/ColPivHouseholderQR.h:598:19:
+/workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/emmintrin.h:135:24: warning: array subscript [2, 3] is outside array bounds of 'double [3]' [-Warray-bounds=]
+  135 |   return *(__m128d_u *)__P;
+      |                        ^~~
+/workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/DenseStorage.h: In member function 'void Eigen::ColPivHouseholderQR<MatrixType, PermutationIndex>::_solve_impl(const RhsType&, DstType&) const [with RhsType = Eigen::Matrix<double, 3, 1>; DstType = Eigen::Matrix<double, 3, 1>; MatrixType_ = Eigen::Matrix<double, 3, 3>; PermutationIndex_ = int]':
+/workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/DenseStorage.h:69:41: note: at offset [32, 64] into object 'Eigen::internal::plain_array<double, 3, 0, 0>::array' of size 24
+   69 |   EIGEN_ALIGN_TO_BOUNDARY(alignof(T)) T array[Size];
+      |                                         ^~~~~
+In function '__m128d _mm_loadu_pd(const double*)',
+    inlined from 'Packet Eigen::internal::ploadu(const typename unpacket_traits<T>::type*) [with Packet = __vector(2) double]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h:1375:22,
+    inlined from 'Packet Eigen::internal::ploadt(const typename unpacket_traits<T>::type*) [with Packet = __vector(2) double; int Alignment = 0]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/GenericPacketMath.h:1407:26,
+    inlined from 'PacketType Eigen::internal::mapbase_evaluator<Derived, PlainObjectType>::packet(Eigen::Index) const [with int LoadMode = 0; PacketType = __vector(2) double; Derived = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; PlainObjectType = Eigen::Matrix<double, -1, 1, 0, 3, 1>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/CoreEvaluators.h:1273:40,
+    inlined from 'PacketType Eigen::internal::inner_product_evaluator<Func, Lhs, Rhs>::packet(Eigen::Index) const [with PacketType = __vector(2) double; int LhsMode = 0; int RhsMode = 0; Func = Eigen::internal::scalar_inner_product_op<double, double, false>; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:94:68,
+    inlined from 'static Eigen::internal::inner_product_impl<Evaluator, true>::Scalar Eigen::internal::inner_product_impl<Evaluator, true>::run(const Evaluator&) [with Evaluator = Eigen::internal::inner_product_evaluator<Eigen::internal::scalar_inner_product_op<double, double, false>, Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false> >]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:151:46,
+    inlined from 'static Eigen::internal::default_inner_product_impl<Lhs, Rhs, Conj>::result_type Eigen::internal::default_inner_product_impl<Lhs, Rhs, Conj>::run(const Eigen::MatrixBase<Derived>&, const Eigen::MatrixBase<Rhs>&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; bool Conj = false]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/InnerProduct.h:250:46,
+    inlined from 'static void Eigen::internal::generic_product_impl<Lhs, Rhs, Eigen::DenseShape, Eigen::DenseShape, 6>::evalTo(Dst&, const Lhs&, const Rhs&) [with Dst = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/ProductEvaluators.h:241:35,
+    inlined from 'static void Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename std::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct)), void>::type>::run(DstXprType&, const SrcXprType&, const Eigen::internal::assign_op<Scalar, Scalar>&) [with DstXprType = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >; Rhs = Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>; int Options = 0; Scalar = double]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/ProductEvaluators.h:133:43,
+    inlined from 'constexpr void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; Src = Eigen::Product<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>, 0>; Func = assign_op<double, double>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/AssignEvaluator.h:920:51,
+    inlined from 'ExpressionType& Eigen::NoAlias<ExpressionType, StorageBase>::operator=(const StorageBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false> >, Eigen::Block<Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>, -1, 1, false>, 0>; ExpressionType = Eigen::Map<Eigen::Matrix<double, 1, 1, 1, 1, 1>, 0, Eigen::Stride<0, 0> >; StorageBase = Eigen::MatrixBase]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/NoAlias.h:42:29,
+    inlined from 'void Eigen::MatrixBase<Derived>::applyHouseholderOnTheLeft(const EssentialPart&, const Scalar&, Scalar*) [with EssentialPart = Eigen::Block<const Eigen::Matrix<double, 3, 3>, -1, 1, false>; Derived = Eigen::Block<Eigen::Matrix<double, 3, 1>, -1, 1, false>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/Householder.h:113:19,
+    inlined from 'void Eigen::HouseholderSequence<VectorsType, CoeffsType, Side>::applyThisOnTheLeft(Dest&, Workspace&, bool) const [with Dest = Eigen::Matrix<double, 3, 1>; Workspace = Eigen::Matrix<double, 1, 1, 1, 1, 1>; VectorsType = Eigen::Matrix<double, 3, 3>; CoeffsType = Eigen::Matrix<double, 3, 1>; int Side = 1]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:368:44,
+    inlined from 'void Eigen::HouseholderSequence<VectorsType, CoeffsType, Side>::applyThisOnTheLeft(Dest&, bool) const [with Dest = Eigen::Matrix<double, 3, 1>; VectorsType = Eigen::Matrix<double, 3, 3>; CoeffsType = Eigen::Matrix<double, 3, 1>; int Side = 1]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:324:23,
+    inlined from 'void Eigen::MatrixBase<Derived>::applyOnTheLeft(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::HouseholderSequence<Eigen::Matrix<double, 3, 3>, Eigen::Matrix<double, 3, 1>, 1>; Derived = Eigen::Matrix<double, 3, 1>]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/MatrixBase.h:540:37,
+    inlined from 'void Eigen::ColPivHouseholderQR<MatrixType, PermutationIndex>::_solve_impl(const RhsType&, DstType&) const [with RhsType = Eigen::Matrix<double, 3, 1>; DstType = Eigen::Matrix<double, 3, 1>; MatrixType_ = Eigen::Matrix<double, 3, 3>; PermutationIndex_ = int]' at /workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/QR/ColPivHouseholderQR.h:598:19:
+/workspaces/mighty-reproduction/work/root/envs/ros/lib/gcc/x86_64-conda-linux-gnu/15.3.0/include/emmintrin.h:135:24: warning: array subscript [3, 4] is outside array bounds of 'double [3]' [-Warray-bounds=]
+  135 |   return *(__m128d_u *)__P;
+      |                        ^~~
+/workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/DenseStorage.h: In member function 'void Eigen::ColPivHouseholderQR<MatrixType, PermutationIndex>::_solve_impl(const RhsType&, DstType&) const [with RhsType = Eigen::Matrix<double, 3, 1>; DstType = Eigen::Matrix<double, 3, 1>; MatrixType_ = Eigen::Matrix<double, 3, 3>; PermutationIndex_ = int]':
+/workspaces/mighty-reproduction/work/root/envs/ros/include/eigen3/Eigen/src/Core/DenseStorage.h:69:41: note: at offset [48, 80] into object 'Eigen::internal::plain_array<double, 3, 0, 0>::array' of size 24
+   69 |   EIGEN_ALIGN_TO_BOUNDARY(alignof(T)) T array[Size];
+      |                                         ^~~~~
+---
+Finished <<< mighty [2min 42s]
+
+Summary: 6 packages finished [4min 11s]
+  6 packages had stderr output: decomp_ros_msgs decomp_rviz_plugins decomp_test_node decomp_util dynus_interfaces mighty
+Done. Try: RATE=0.25 bash run.sh static_test.py first 60 60

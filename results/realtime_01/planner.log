@@ -1,0 +1,21 @@
+[37;1m2026-12-27 19:57:40.129 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed to create segment fastrtps_3229413b67d2c6b2: No such file or directory[34;1m -> Function [36mSegment[m
+[37;1m2026-12-27 19:57:40.130 [31;1m[[37;1mRTPS_MSG_OUT[31;1m Error] [37mNo such file or directory[34;1m -> Function [36minit[m
+[37;1m2026-12-27 19:57:40.130 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUnable to Register SHM Transport. SHM Transport is not supported in the current platform.[34;1m -> Function [36mRTPSParticipantImpl[m
+[37;1m2026-12-27 19:57:40.130 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mCannot create participant due to initialization error[34;1m -> Function [36mcreateParticipant[m
+[37;1m2026-12-27 19:57:40.130 [31;1m[[37;1mDOMAIN_PARTICIPANT[31;1m Error] [37mProblem creating RTPSParticipant[34;1m -> Function [36menable[m
+
+>>> [rcutils|error_handling.c:108] rcutils_set_error_state()
+This error state is being overwritten:
+
+  '__create_participant failed to create participant, at /home/runner/conda-bld/bld/rattler-build_ros2-rmw-fastrtps-shared-cpp_1790686233/work/ros2-rmw-fastrtps-shared-cpp/src/work/src/participant.cpp:105, at /home/runner/conda-bld/bld/rattler-build_ros2-rcl_1790686812/work/ros2-rcl/src/work/src/rcl/node.c:263'
+
+with this new error message:
+
+  'rcl node's rmw handle is invalid, at /home/runner/conda-bld/bld/rattler-build_ros2-rcl_1790686812/work/ros2-rcl/src/work/src/rcl/node.c:415'
+
+rcutils_reset_error() should be called after error handling to avoid this.
+<<<
+[ERROR] [1798401460.130398861] [rcl]: Failed to fini publisher for node: 1
+terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+  what():  failed to initialize rcl node: rcl node's rmw handle is invalid, at /home/runner/conda-bld/bld/rattler-build_ros2-rcl_1790686812/work/ros2-rcl/src/work/src/rcl/node.c:415
+[ros2run]: Aborted

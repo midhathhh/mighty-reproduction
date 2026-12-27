@@ -13,14 +13,17 @@ keys = sorted({k for r in runs.values() for k in r})
 with open(H + "/results.csv", "w", newline="") as f:
     w = csv.DictWriter(f, ["run"] + keys); w.writeheader(); [w.writerow({"run": k, **v}) for k, v in runs.items()]
 out = []; S = pick(r"static_\d+"); g = lambda k, rs: [r[k] for r in rs]
-out += ["### 1. Static forest, 305 m, 569 pillars\n", "| | This reproduction | Paper (Table IV) |", "|---|---|---|",
-        f"| Success | {sum(g('success', S))} of {len(S)} | 10 of 10 |", f"| Travel time (s) | {ms(g('travel_time_s', S))} | 79.0 |",
-        f"| Path length (m) | {ms(g('path_length_m', S))} | 310.9 |", f"| Optimisation time (ms) | {ms(g('t_opt_ms', S))} | 10.5 |",
-        f"| Jerk integral (m/s²) | {ms(g('jerk_integral', S))} | 522.2 |", f"| RMS jerk (m/s³) | {ms(g('jerk_rms', S))} | 9.4 |",
-        f"| Velocity / acceleration / jerk limit violations (%) | {np.mean(g('vel_viol_pct', S)):.2f} / {np.mean(g('acc_viol_pct', S)):.2f} / {np.mean(g('jerk_viol_pct', S)):.2f} | 0.0 / 0.0 / 0.0 |",
-        f"| Closest gap, drone centre to pillar surface (m) | {min(g('min_gap_m', S)):.2f} | not given |", ""]
+Q1 = pick(r"realtime_\d+")
+out += ["### 1. Static forest, 305 m, 569 pillars\n", "| | Quarter speed, 2 cores | Near real time, 4 cores | Paper (Table IV) |", "|---|---|---|---|"]
+def r3(n, f, paper): out.append(f"| {n} | {f(S)} | {f(Q1) if Q1 else '-'} | {paper} |")
+r3("Reached the goal", lambda r: f"{sum(g('reached', r))} of {len(r)}", "10 of 10"); r3("Success (goal reached, no collision)", lambda r: f"{sum(g('success', r))} of {len(r)}", "10 of 10")
+r3("Travel time (s)", lambda r: ms(g("travel_time_s", r)), "79.0"); r3("Path length (m)", lambda r: ms(g("path_length_m", r)), "310.9")
+r3("Optimisation time (ms)", lambda r: ms(g("t_opt_ms", r)), "10.5"); r3("Jerk integral (m/s²)", lambda r: ms(g("jerk_integral", r)), "522.2"); r3("RMS jerk (m/s³)", lambda r: ms(g("jerk_rms", r)), "9.4")
+r3("Velocity / acceleration / jerk limit violations (%)", lambda r: " / ".join(f"{np.mean(g(k, r)):.2f}" for k in ("vel_viol_pct", "acc_viol_pct", "jerk_viol_pct")), "0.0 / 0.0 / 0.0")
+r3("Closest gap, drone centre to pillar surface (m)", lambda r: f"{min(g('min_gap_m', r)):.2f}", "not given")
+r3("Speed compared with real time", lambda r: f"{np.mean([x.get('true_rate', x['rate']) for x in r]):.2f}", "not given"); out.append("")
 D, M, N = pick(r"dyn100_\d+"), pick(r"mixed_\d+"), pick(r"near_\d+")
-out += ["### 2. Moving obstacles, 105 m\n", "| | 100 moving boxes | 50 moving boxes + 130 pillars | same 10 scenes, avoidance radius 1.3 m |", "|---|---|---|---|"]
+out += ["### 2. Moving obstacles, 105 m\n", "| | 100 moving boxes | 50 moving boxes + 130 pillars | same scenes, avoidance radius 1.3 m |", "|---|---|---|---|"]
 row = lambda n, f: out.append(f"| {n} | {f(D)} | {f(M)} | {f(N) if N else '-'} |")
 row("Success, this reproduction", lambda r: f"{sum(g('success', r))} of {len(r)}")
 out.append("| Success, paper | 10 of 10 | 10 of 10 | - |")

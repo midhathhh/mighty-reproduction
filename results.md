@@ -1,28 +1,30 @@
 ### 1. Static forest, 305 m, 569 pillars
 
-| | This reproduction | Paper (Table IV) |
-|---|---|---|
-| Success | 10 of 10 | 10 of 10 |
-| Travel time (s) | 79.0 ± 0.2 | 79.0 |
-| Path length (m) | 309.8 ± 0.3 | 310.9 |
-| Optimisation time (ms) | 10.9 ± 0.5 | 10.5 |
-| Jerk integral (m/s²) | 410.4 ± 14.0 | 522.2 |
-| RMS jerk (m/s³) | 8.5 ± 0.2 | 9.4 |
-| Velocity / acceleration / jerk limit violations (%) | 0.02 / 0.00 / 0.00 | 0.0 / 0.0 / 0.0 |
-| Closest gap, drone centre to pillar surface (m) | 0.11 | not given |
+| | Quarter speed, 2 cores | Near real time, 4 cores | Paper (Table IV) |
+|---|---|---|---|
+| Reached the goal | 10 of 10 | 10 of 10 | 10 of 10 |
+| Success (goal reached, no collision) | 10 of 10 | 8 of 10 | 10 of 10 |
+| Travel time (s) | 79.0 ± 0.2 | 79.5 ± 0.4 | 79.0 |
+| Path length (m) | 309.8 ± 0.3 | 310.2 ± 0.6 | 310.9 |
+| Optimisation time (ms) | 10.9 ± 0.5 | 13.3 ± 0.8 | 10.5 |
+| Jerk integral (m/s²) | 410.4 ± 14.0 | 428.4 ± 28.8 | 522.2 |
+| RMS jerk (m/s³) | 8.5 ± 0.2 | 8.4 ± 0.4 | 9.4 |
+| Velocity / acceleration / jerk limit violations (%) | 0.02 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.0 / 0.0 / 0.0 |
+| Closest gap, drone centre to pillar surface (m) | 0.11 | -0.03 | not given |
+| Speed compared with real time | 0.25 | 0.93 | not given |
 
 ### 2. Moving obstacles, 105 m
 
-| | 100 moving boxes | 50 moving boxes + 130 pillars | same 10 scenes, avoidance radius 1.3 m |
+| | 100 moving boxes | 50 moving boxes + 130 pillars | same scenes, avoidance radius 1.3 m |
 |---|---|---|---|
-| Success, this reproduction | 10 of 10 | 6 of 10 | 10 of 10 |
+| Success, this reproduction | 10 of 10 | 12 of 20 | 20 of 20 |
 | Success, paper | 10 of 10 | 10 of 10 | - |
-| Avoided every moving box | 10 of 10 | 10 of 10 | 10 of 10 |
-| Flights that hit a pillar | 0 of 10 | 4 of 10 | 0 of 10 |
-| Closest centre-to-centre distance (m) | 0.98 | 1.10 | 1.01 |
+| Avoided every moving box | 10 of 10 | 20 of 20 | 20 of 20 |
+| Flights that hit a pillar | 0 of 10 | 8 of 20 | 0 of 20 |
+| Closest centre-to-centre distance (m) | 0.98 | 1.10 | 0.97 |
 | Same, paper (m) | 0.8 | 1.0 | - |
 | Closest gap to a box surface (m) | 0.42 | 0.43 | 0.30 |
-| Travel time (s) | 56.6 ± 2.4 | 56.9 ± 4.3 | 53.8 ± 0.1 |
+| Travel time (s) | 56.6 ± 2.4 | 56.0 ± 3.1 | 53.8 ± 0.1 |
 
 ### 3. My addition: how far must the drone see at 4 m/s?
 
